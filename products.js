@@ -40,7 +40,7 @@ window.YIGHT_PRODUCTS = [
     ],
     price: 49.99,
     compareAt: 74.95, // sum of the five individual prices
-    cover: "",
+    cover: "assets/covers/bundle.jpg",
     links: { payhip: "https://payhip.com/b/PK6J5", gumroad: "https://pillowgaze.gumroad.com/l/complete-life-reset-bundle", whop: "https://whop.com/pillowgaze-gumroad-com/yight-complete-life-reset-bundle-the-ultimate-30-day-life-reset-collection/", kofi: "", amazon: "" }
   },
   {
@@ -59,7 +59,7 @@ window.YIGHT_PRODUCTS = [
       "Budget grocery guide"
     ],
     price: 9.99,
-    cover: "",
+    cover: "assets/covers/money.jpg",
     links: { payhip: "https://payhip.com/b/rMYAH", gumroad: "https://pillowgaze.gumroad.com/l/30-day-money-reset", whop: "https://whop.com/pillowgaze-gumroad-com/stop-living-paycheck-to-paycheck-the-30-day-money-reset/", kofi: "", amazon: "" }
   },
   {
@@ -71,7 +71,7 @@ window.YIGHT_PRODUCTS = [
       "Plan simpler meals, shop smarter and cut grocery waste — so eating well stops feeling expensive or complicated.",
     bullets: ["Meal planning made simple", "Smarter grocery shopping", "Less waste, lower bills"],
     price: 14.99,
-    cover: "",
+    cover: "assets/covers/food.jpg",
     links: { payhip: "https://payhip.com/b/tBDgc", gumroad: "https://pillowgaze.gumroad.com/l/30-day-food-grocery-reset", whop: "https://whop.com/pillowgaze-gumroad-com/eat-healthy-for-less-the-30-day-food-grocery-reset/", kofi: "", amazon: "" }
   },
   {
@@ -83,7 +83,7 @@ window.YIGHT_PRODUCTS = [
       "A step-by-step reset for your space, your time and your to-do list, built around small daily actions that stick.",
     bullets: ["Daily organizing actions", "Routines for home and schedule", "Simple systems you can keep"],
     price: 14.99,
-    cover: "",
+    cover: "assets/covers/organized.jpg",
     links: { payhip: "https://payhip.com/b/CAz9x", gumroad: "https://pillowgaze.gumroad.com/l/30-day-organization-reset", whop: "https://whop.com/pillowgaze-gumroad-com/get-your-life-organized-the-30-day-life-organization-reset/", kofi: "", amazon: "" }
   },
   {
@@ -95,7 +95,7 @@ window.YIGHT_PRODUCTS = [
       "Two weeks of practical habit changes to improve your evenings, your sleep routine and how you feel the next day.",
     bullets: ["14-day guided reset", "Evening and morning routines", "Habit tracking"],
     price: 14.99,
-    cover: "",
+    cover: "assets/covers/sleep.jpg",
     links: { payhip: "https://payhip.com/b/GsbF6", gumroad: "https://pillowgaze.gumroad.com/l/14-day-sleep-reset", whop: "https://whop.com/pillowgaze-gumroad-com/sleep-better-live-better-the-14-day-sleep-reset/", kofi: "", amazon: "" }
   },
   {
@@ -107,7 +107,7 @@ window.YIGHT_PRODUCTS = [
       "Simple, sustainable steps for movement, nutrition and daily habits — written for busy adults who want to feel strong again.",
     bullets: ["Movement you can stick with", "Everyday nutrition habits", "Progress you can track"],
     price: 19.99,
-    cover: "",
+    cover: "assets/covers/health40.jpg",
     links: { payhip: "https://payhip.com/b/ZFtmW", gumroad: "https://pillowgaze.gumroad.com/l/rebuild-health-after-40", whop: "https://whop.com/pillowgaze-gumroad-com/rebuild-your-health-after-40/", kofi: "", amazon: "" }
   }
 ];
