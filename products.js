@@ -19,7 +19,7 @@ window.YIGHT_SITE = {
     whop: "",
     amazon: ""
   },
-  logo: "", // e.g. "assets/logo.png" once uploaded
+  logo: "assets/logo.png", // e.g. "assets/logo.png" once uploaded
   contactEmail: "" // optional, shown in footer if filled
 };
 

@@ -36,7 +36,7 @@ img{max-width:100%;display:block}
 .top{position:sticky;top:0;z-index:20;background:rgba(11,29,51,.96);backdrop-filter:blur(8px);color:#fff}
 .top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:19px;letter-spacing:.01em}
-.brand img{height:36px;width:auto}
+.brand img{height:52px;width:auto}
 .mark{width:34px;height:34px;border-radius:9px;background:var(--teal);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:17px}
 .brand small{color:var(--teal2);font-weight:700}
 .nav{margin-left:auto;display:flex;gap:6px 18px;flex-wrap:wrap}
