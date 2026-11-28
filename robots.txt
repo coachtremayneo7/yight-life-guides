@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coachtremayneo7.github.io/yight-life-guides/sitemap.xml
