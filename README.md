@@ -17,4 +17,4 @@ Until then a branded placeholder cover is shown.
 
 ## Go live
 Settings → Pages → Source: Deploy from a branch → `main` / root → Save.
-URL: https://coachtremayneo7.github.io/yight-life-guides/
+URL: https://guides.yightgroup.com/
