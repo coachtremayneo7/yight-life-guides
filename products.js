@@ -41,7 +41,7 @@ window.YIGHT_PRODUCTS = [
     price: 49.99,
     compareAt: 74.95, // sum of the five individual prices
     cover: "",
-    links: { payhip: "https://payhip.com/b/PK6J5", gumroad: "https://pillowgaze.gumroad.com/l/complete-life-reset-bundle", whop: "", kofi: "", amazon: "" }
+    links: { payhip: "https://payhip.com/b/PK6J5", gumroad: "https://pillowgaze.gumroad.com/l/complete-life-reset-bundle", whop: "https://whop.com/pillowgaze-gumroad-com/yight-complete-life-reset-bundle-the-ultimate-30-day-life-reset-collection/", kofi: "", amazon: "" }
   },
   {
     id: "money",
@@ -60,7 +60,7 @@ window.YIGHT_PRODUCTS = [
     ],
     price: 9.99,
     cover: "",
-    links: { payhip: "https://payhip.com/b/rMYAH", gumroad: "https://pillowgaze.gumroad.com/l/30-day-money-reset", whop: "", kofi: "", amazon: "" }
+    links: { payhip: "https://payhip.com/b/rMYAH", gumroad: "https://pillowgaze.gumroad.com/l/30-day-money-reset", whop: "https://whop.com/pillowgaze-gumroad-com/stop-living-paycheck-to-paycheck-the-30-day-money-reset/", kofi: "", amazon: "" }
   },
   {
     id: "food",
@@ -72,7 +72,7 @@ window.YIGHT_PRODUCTS = [
     bullets: ["Meal planning made simple", "Smarter grocery shopping", "Less waste, lower bills"],
     price: 14.99,
     cover: "",
-    links: { payhip: "https://payhip.com/b/tBDgc", gumroad: "https://pillowgaze.gumroad.com/l/30-day-food-grocery-reset", whop: "", kofi: "", amazon: "" }
+    links: { payhip: "https://payhip.com/b/tBDgc", gumroad: "https://pillowgaze.gumroad.com/l/30-day-food-grocery-reset", whop: "https://whop.com/pillowgaze-gumroad-com/eat-healthy-for-less-the-30-day-food-grocery-reset/", kofi: "", amazon: "" }
   },
   {
     id: "organized",
@@ -84,7 +84,7 @@ window.YIGHT_PRODUCTS = [
     bullets: ["Daily organizing actions", "Routines for home and schedule", "Simple systems you can keep"],
     price: 14.99,
     cover: "",
-    links: { payhip: "https://payhip.com/b/CAz9x", gumroad: "https://pillowgaze.gumroad.com/l/30-day-organization-reset", whop: "", kofi: "", amazon: "" }
+    links: { payhip: "https://payhip.com/b/CAz9x", gumroad: "https://pillowgaze.gumroad.com/l/30-day-organization-reset", whop: "https://whop.com/pillowgaze-gumroad-com/get-your-life-organized-the-30-day-life-organization-reset/", kofi: "", amazon: "" }
   },
   {
     id: "sleep",
@@ -96,7 +96,7 @@ window.YIGHT_PRODUCTS = [
     bullets: ["14-day guided reset", "Evening and morning routines", "Habit tracking"],
     price: 14.99,
     cover: "",
-    links: { payhip: "https://payhip.com/b/GsbF6", gumroad: "https://pillowgaze.gumroad.com/l/14-day-sleep-reset", whop: "", kofi: "", amazon: "" }
+    links: { payhip: "https://payhip.com/b/GsbF6", gumroad: "https://pillowgaze.gumroad.com/l/14-day-sleep-reset", whop: "https://whop.com/pillowgaze-gumroad-com/sleep-better-live-better-the-14-day-sleep-reset/", kofi: "", amazon: "" }
   },
   {
     id: "health40",
@@ -108,6 +108,6 @@ window.YIGHT_PRODUCTS = [
     bullets: ["Movement you can stick with", "Everyday nutrition habits", "Progress you can track"],
     price: 19.99,
     cover: "",
-    links: { payhip: "https://payhip.com/b/ZFtmW", gumroad: "https://pillowgaze.gumroad.com/l/rebuild-health-after-40", whop: "", kofi: "", amazon: "" }
+    links: { payhip: "https://payhip.com/b/ZFtmW", gumroad: "https://pillowgaze.gumroad.com/l/rebuild-health-after-40", whop: "https://whop.com/pillowgaze-gumroad-com/rebuild-your-health-after-40/", kofi: "", amazon: "" }
   }
 ];
