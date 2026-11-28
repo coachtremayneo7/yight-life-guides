@@ -74,9 +74,17 @@
   // Store directory: only verified (filled-in) store links are shown
   const order = ["payhip", "gumroad", "kofi", "whop", "amazon"];
   const live = order.filter(k => okUrl(SITE.stores[k]));
-  document.getElementById("slist").innerHTML = live.length
-    ? live.map(k => `<a class="store${k === "payhip" ? " primary" : ""}" href="${esc(SITE.stores[k])}" target="_blank" rel="noopener"><b>${STORE_NAMES[k]}</b><span>${STORE_NOTES[k]}</span></a>`).join("")
-    : `<div class="store"><b>Stores opening soon</b><span>Our guides are launching on Payhip and other stores shortly.</span></div>`;
+  // A store with no main page but verified product links gets a tile listing those products
+  const productTile = k => {
+    const items = P.filter(p => okUrl((p.links || {})[k]));
+    if (!items.length) return "";
+    return `<details class="store"><summary><span class="st"><b>${STORE_NAMES[k]}</b><span>${STORE_NOTES[k]} · ${items.length} products</span></span></summary>${items.map(p => `<a href="${esc(p.links[k])}" target="_blank" rel="noopener">${esc(p.title)}</a>`).join("")}</details>`;
+  };
+  const tiles = order.map(k => okUrl(SITE.stores[k])
+    ? `<a class="store${k === "payhip" ? " primary" : ""}" href="${esc(SITE.stores[k])}" target="_blank" rel="noopener"><b>${STORE_NAMES[k]}</b><span>${STORE_NOTES[k]}</span></a>`
+    : productTile(k)).join("");
+  document.getElementById("slist").innerHTML = tiles ||
+    `<div class="store"><b>Stores opening soon</b><span>Our guides are launching on Payhip and other stores shortly.</span></div>`;
 
   // Logo, contact, year
   if (SITE.logo) document.querySelectorAll(".brand").forEach(a => { a.innerHTML = `<img src="${esc(SITE.logo)}" alt="YIGHT Life Guides">`; });

@@ -128,3 +128,10 @@ footer .wrap{padding-block:40px;display:grid;gap:18px}
 footer .brand{color:#fff}
 .disc{border-top:1px solid var(--navy3);padding-top:18px;font-size:13px;line-height:1.6}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+details.store{margin:0;color:#fff}
+details.store summary{padding:0;min-height:0;font-weight:700}
+details.store summary::after{color:var(--teal2)}
+details.store>a{display:block;padding:8px 0;font-size:14px;color:var(--teal2);border-top:1px solid var(--navy3)}
+details.store>a:first-of-type{margin-top:8px}
+details.store summary .st{display:flex;flex-direction:column;gap:4px;color:#fff;font-size:inherit}
+details.store summary .st span{font-weight:400;color:#9fb3c8}
